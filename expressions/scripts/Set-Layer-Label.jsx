@@ -1,2 +1,0 @@
-// Set label color index 0–16
-(function(){var c=app.project.activeItem;if(!(c instanceof CompItem)){alert("Open a composition first.");return;}var ls=c.selectedLayers;app.beginUndoGroup("Set-Layer-Label");try{var s=prompt("Label index (0-16)","9");if(s===null)return;var n=Number(s);if(s===""||!isFinite(n)||n<0||n>16||Math.floor(n)!==n){alert("Invalid label");return;}for(var i=0;i<ls.length;i++)ls[i].label=n;}catch(e){alert(e.toString());}finally{app.endUndoGroup();}})();
