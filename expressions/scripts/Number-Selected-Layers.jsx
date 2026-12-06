@@ -1,0 +1,2 @@
+// Number selected layers in timeline order
+(function(){var c=app.project.activeItem;if(!(c instanceof CompItem)){alert("Open a composition first.");return;}var ls=c.selectedLayers;app.beginUndoGroup("Number-Selected-Layers");try{ls.sort(function(a,b){return a.index-b.index;}); for(var i=0;i<ls.length;i++)ls[i].name=(i+1)+"_"+ls[i].name;}catch(e){alert(e.toString());}finally{app.endUndoGroup();}})();
