@@ -1,21 +1,7 @@
-// Random Digits Freeze
-// Apply to Source Text in Adobe After Effects
-
-var finalNumber = "2026";
-var duration = 3;
-var speed = 15;
-
-var t = time - inPoint;
-var result = "";
-
-if (t < duration) {
-    seedRandom(Math.floor(t * speed), true);
-
-    for (var i = 0; i < finalNumber.length; i++) {
-        result += Math.floor(random(0, 10));
-    }
-} else {
-    result = finalNumber;
-}
-
-result;
+// Random digits then final text
+// Apply to: Source Text
+var target="2026",d=3,rate=15;
+var t=time-inPoint,s="";
+seedRandom(Math.floor(t*rate),true);
+for(var i=0;i<target.length;i++) s+=Math.floor(random(0,10));
+t<d?s:target;

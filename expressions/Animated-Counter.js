@@ -1,12 +1,4 @@
-// Animated Number Counter for Adobe After Effects
-// Apply to Source Text
-
-var startNumber = 0;
-var endNumber = 100;
-var duration = 3;
-var decimals = 0;
-
-var t = clamp(time - inPoint, 0, duration);
-var value = ease(t, 0, duration, startNumber, endNumber);
-
-value.toFixed(decimals);
+// Smooth number counter
+// Apply to: Source Text
+var a=0,b=100,d=3;
+ease(clamp(time-inPoint,0,d),0,d,a,b).toFixed(0);
